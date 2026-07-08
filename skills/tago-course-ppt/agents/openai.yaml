@@ -1,0 +1,4 @@
+interface:
+  display_name: "塔哥课程 PPT"
+  short_description: "把课程稿重构成塔哥风格原生课堂 PPT。"
+  default_prompt: "Use $tago-course-ppt to turn this Chinese course transcript or outline into a Tago-style step-by-step native editable PPTX with rich classroom content, calm premium visuals, and render QA."
